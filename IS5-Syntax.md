@@ -9,36 +9,40 @@ usage:
 `print({value});`
 
 example:
-`print("hello world");`
-
+```javascript
+print("hello world");`
+```
 execution check order: 2
 
 Note: needs to be changed to a console object to improve commands execution.
-
+***
 ### **delete** (CMM - delete)
 deletes the object (deletes the scratch clone)
 
 usage:`delete;`
 
 example:
-`delete;`
+```javascript
+delete;
+```
 
 execution check order: last
 
 Note: needs to clear the stack memory of the object when deleted.
-
-
+***
 ### **mark** (COMPILED)
 marks a point where a goto command can go.
 
 usage:`mark {mark name};`
 
 example:
-`mark loop_start;
+```javascript
+mark loop_start;
 print("this is an infinite loop!");
-goto loop_start;`
+goto loop_start;
+```
 
-
+***
 
 ### **goto** (CMM - goto)
 sets the current line that the object will execute to a specific line.
@@ -46,9 +50,11 @@ sets the current line that the object will execute to a specific line.
 usage:`goto {mark point};
 
 example:
-`mark loop_start;`
-`print("this is an infinite loop!");`
-`goto loop_start;`
+```javascript
+mark loop_start;
+print("this is an infinite loop!");
+goto loop_start;
+```
 
 execution check order: 2
 
