@@ -56,9 +56,7 @@ print("this is an infinite loop!");
 goto loop_start;
 ```
 
-execution check order: 2
 
-Note: needs to be changed to a console object to improve commands execution.
 
 ### **** (CMM - )
 
