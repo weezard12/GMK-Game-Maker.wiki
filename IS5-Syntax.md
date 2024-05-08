@@ -113,3 +113,12 @@ mouse:
 * `mouse_y`
 * `mouse_touch`
 * `mouse_click`
+
+## colliders built in functions:
+### collides
+true if collides with any collider.
+
+***
+
+### collidestag
+true if collides with collider that have specific tag.
