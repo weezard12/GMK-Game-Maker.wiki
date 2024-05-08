@@ -47,7 +47,7 @@ goto loop_start;
 ### **goto** (CMM - goto)
 sets the current line that the object will execute to a specific line.
 
-usage:`goto {mark point};
+usage:`goto {mark point};`
 
 example:
 ```javascript
@@ -69,3 +69,28 @@ example:
 execution check order: 2
 
 Note: needs to be changed to a console object to improve commands execution.
+
+## **loops:**
+### for (COMPILED)
+loops a value times on scope.
+
+usage: `for {var name} in range({value}){};`
+
+example:
+```javascript
+for i in range(10){
+print(i);
+}
+```
+###**while** - (COMPILED)
+loops until the value is true.
+
+usage: `while({value}){};`
+
+example:
+```javascript
+private var i (0);
+while(i<10){
+print(i);
+}
+```
