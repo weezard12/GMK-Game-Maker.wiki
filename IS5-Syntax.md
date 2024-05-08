@@ -94,3 +94,22 @@ while(i<10){
 print(i);
 }
 ```
+
+## **input**
+### **info** - (CMM - info)
+gets the info on mouse and keyboard states.
+
+keyboard:
+* key_pressed
+
+example:
+```javascript
+if(info key_pressed("d")){
+print("d key pressed");
+};
+```
+mouse:
+* `mouse_x`
+* `mouse_y`
+* `mouse_touch`
+* `mouse_click`
