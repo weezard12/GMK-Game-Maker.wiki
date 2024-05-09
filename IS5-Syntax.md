@@ -132,5 +132,5 @@ print("collision);
 ```
 
 ***
-###remove
+### remove
 clear the collider from stack and collision detection list.
