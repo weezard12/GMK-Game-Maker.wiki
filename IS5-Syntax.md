@@ -122,3 +122,14 @@ true if collides with any collider.
 
 ### collidestag
 true if collides with collider that have specific tag.
+
+example:
+```javasctipt
+private bcollider hitbox (new bcollider(this));
+if(hitbox.collidestag("some_collider_tag")){
+print("collision);
+}
+```
+***
+###remove
+clear the collider from stack and collision detection list.
